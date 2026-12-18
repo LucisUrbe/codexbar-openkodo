@@ -59,6 +59,7 @@ jobs:
       - name: Publish GitHub Release
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
           TAG: ${{ github.ref_name }}
         run: |
           PRERELEASE_FLAG=""
@@ -68,6 +69,7 @@ jobs:
           gh release create "$TAG" \
             dist/openkodo.ts \
             dist/SHA256SUMS \
+            --repo "$GH_REPO" \
             --title "$TAG" \
             --generate-notes \
             $PRERELEASE_FLAG
