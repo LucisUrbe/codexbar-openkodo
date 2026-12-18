@@ -1,0 +1,15 @@
+{
+  "email": "legacy@example.com",
+  "plan": "Pro",
+  "credits_remaining_micros": 87500000,
+  "credits_included_micros": 100000000,
+  "credits_per_5h_micros": 25000000,
+  "cost_5h_micros": 12500000,
+  "credits_per_week_micros": 50000000,
+  "cost_7d_micros": 20000000,
+  "oldest_5h": "2026-11-18T15:00:00Z",
+  "oldest_7d": 1763424000,
+  "requests_5h": 100,
+  "requests_limit_5h": 10000,
+  "model_window": {}
+}

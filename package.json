@@ -1,0 +1,20 @@
+{
+  "name": "codexbar-openkodo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unofficial OpenKodo usage provider plugin for CodexBar",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "check:release": "node scripts/check-release.mjs",
+    "check": "npm run typecheck && npm test && npm run check:release"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "email": "demo@example.com",
+  "plan": "Go",
+  "window_5h_used_pct": 16.8,
+  "window_7d_used_pct": 37.8,
+  "plan_used_pct": 26.6,
+  "resets_5h_at": "2026-12-18T12:00:00Z",
+  "resets_7d_at": "2026-12-22T00:00:00Z",
+  "period_end": "2027-01-01T00:00:00Z",
+  "model_window": {
+    "model": "example-model",
+    "used": 120,
+    "limit": 60000
+  }
+}
